@@ -1,3 +1,39 @@
+@font-face {
+    font-family: 'Unna';
+    src: url('fonts/unna-bold-webfont.woff2') format('woff2'),
+        url('fonts/unna-bold-webfont.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Unna';
+    src: url('fonts/unna-bolditalic-webfont.woff2') format('woff2'),
+        url('fonts/unna-bolditalic-webfont.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Unna';
+    src: url('fonts/unna-italic-webfont.woff2') format('woff2'),
+        url('fonts/unna-italic-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: 'Unna';
+    src: url('fonts/unna-regular-webfont.woff2') format('woff2'),
+        url('fonts/unna-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
 body {
     min-height: 100vh;
     margin: 0;
@@ -5,47 +41,52 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    font-family: "Unna";
+    background-color: rgba(11, 11, 12, 0.76);
 }
 
 .containers {
     height: 1000px;
-    width: 1500px;
+    width: 1400px;
     display: flex;
     flex-direction: row;
 }
 
 .image-container {
     background-color: blueviolet;
-    width: 35%;
+    width: 37%;
 }
 
 .register-container {
-    background-color: aqua;
-    width: 65%;
+    background-color: #f3f5f5;
+    width: 63%;
     display: flex;
     flex-direction: column;
 
 }
 
 .form-container {
-    height: 30%;
-    background-color: chocolate;
-    padding: 0 0 0 30px;
-
+    height: 31%;
+    background-color: rgb(255, 255, 255);
+    padding: 0 0 0 50px;
+    box-shadow: 0.5px 6px 11px rgba(31, 31, 31, 0.247);
 }
 
 header {
-    height: 35%;
+    height: 34.5%;
     margin: 0;
     display: flex;
     flex-direction: column-reverse;
-    padding: 0 0 0rem 30px;
+    padding: 0 0 0rem 50px;
+}
 
+header span {
+    font-style: italic;
 }
 
 footer {
-    height: 35%;
-    padding: 20px 0 0 30px;
+    height: 34.5%;
+    padding: 20px 0 0 50px;
 }
 
 .form {
@@ -66,18 +107,51 @@ footer {
 }
 
 .form-row {
-    margin-bottom: 25px;
+    margin-bottom: 20px;
     display: flex;
     flex-direction: column;
+    width: 260px;
+    gap: 2px;
 }
 
 .first {
     margin-top: 0;
 }
 
+.form input {
+    height: 16px;
+    padding: 7px;
+    font-size: 15px;
+    border: 1.7px #E5E7EB solid;
+    border-radius: 4px;
+}
+
+.form input:invalid {
+    border: 1.5px solid rgb(224, 91, 113);
+    /* color: rgb(224, 91, 113); */
+}
+
+.form input:focus {
+    border: none;
+    box-shadow: none;
+    /* color: rgb(60, 141, 233); */
+}
+
+label {
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    color: rgb(41, 41, 41);
+    font-weight: bold;
+}
+
 p {
     margin: 0;
     padding: 0;
+}
+
+.form-container p {
+    /* font-weight: bold; */
+    font-size: 28px;
 }
 
 .form-text {
