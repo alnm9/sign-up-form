@@ -45,6 +45,18 @@ body {
     background-color: rgba(11, 11, 12, 0.76);
 }
 
+label {
+    font-size: 13px;
+    letter-spacing: 0.15rem;
+    color: rgb(41, 41, 41);
+    font-weight: bold;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
 .containers {
     height: 1000px;
     width: 1400px;
@@ -77,17 +89,33 @@ header {
     margin: 0;
     display: flex;
     flex-direction: column-reverse;
-    padding: 0 0 0rem 50px;
+    padding: 0 150px 0px 50px;
 }
 
 header span {
     font-style: italic;
 }
 
-footer {
-    height: 34.5%;
-    padding: 20px 0 0 50px;
+.header-last {
+    margin-top: 3rem;
+    padding-bottom: 2rem;
 }
+
+header p {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.header-first {
+    line-height: 1.2em;
+}
+
+.header-last {
+    margin-bottom: 25px;
+    margin-top: 35px;
+}
+
+
 
 .form {
     height: 100%;
@@ -137,17 +165,7 @@ footer {
     /* color: rgb(60, 141, 233); */
 }
 
-label {
-    font-size: 13px;
-    letter-spacing: 0.15rem;
-    color: rgb(41, 41, 41);
-    font-weight: bold;
-}
 
-p {
-    margin: 0;
-    padding: 0;
-}
 
 .form-container p {
     /* font-weight: bold; */
@@ -160,9 +178,9 @@ p {
     padding-top: 1.3rem;
 }
 
-.header-last {
-    margin-top: 3rem;
-    padding-bottom: 2rem;
+footer {
+    height: 34.5%;
+    padding: 20px 0 0 50px;
 }
 
 button {
@@ -174,10 +192,21 @@ button {
     font-family: "Unna";
     font-weight: bold;
     font-size: 18.5px;
-    margin: 15px 0 35px -5px;
+    margin: 23px 0 35px -5px;
+    box-shadow: 2px 4px 7px rgba(0, 0, 0, 0.336);
 }
 
 button:hover {
     background-color: #4b5c3d;
     cursor: pointer;
+}
+
+footer p {
+    font-size: 18.5px;
+}
+
+footer a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #596D48;
 }
