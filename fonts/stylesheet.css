@@ -5,7 +5,7 @@
 @font-face {
     font-family: 'unnabold';
     src: url('unna-bold-webfont.woff2') format('woff2'),
-         url('unna-bold-webfont.woff') format('woff');
+        url('unna-bold-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 
@@ -17,7 +17,7 @@
 @font-face {
     font-family: 'unnabold_italic';
     src: url('unna-bolditalic-webfont.woff2') format('woff2'),
-         url('unna-bolditalic-webfont.woff') format('woff');
+        url('unna-bolditalic-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 
@@ -29,7 +29,7 @@
 @font-face {
     font-family: 'unnaitalic';
     src: url('unna-italic-webfont.woff2') format('woff2'),
-         url('unna-italic-webfont.woff') format('woff');
+        url('unna-italic-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 
@@ -41,7 +41,17 @@
 @font-face {
     font-family: 'unnaregular';
     src: url('unna-regular-webfont.woff2') format('woff2'),
-         url('unna-regular-webfont.woff') format('woff');
+        url('unna-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+@font-face {
+    font-family: 'norsebold';
+    src: url('norse-bold-webfont.woff2') format('woff2'),
+        url('norse-bold-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 
