@@ -32,6 +32,14 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'norsebold';
+    src: url('fonts/norse-bold-webfont.woff2') format('woff2'),
+        url('fonts/norse-bold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
 
 
 body {
@@ -42,6 +50,7 @@ body {
     justify-content: center;
     align-items: center;
     font-family: "Unna";
+
     background-color: rgba(11, 11, 12, 0.76);
 }
 
@@ -64,10 +73,7 @@ p {
     flex-direction: row;
 }
 
-.image-container {
-    background-color: blueviolet;
-    width: 37%;
-}
+
 
 .register-container {
     background-color: #f3f5f5;
@@ -209,4 +215,60 @@ footer a {
     text-decoration: none;
     font-weight: bold;
     color: #596D48;
+}
+
+div .image-container {
+    width: 37%;
+    position: relative;
+}
+
+.back-img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+div .logo {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    height: 15%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.473);
+    top: 195px;
+}
+
+.logo p {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-family: 'norsebold';
+    font-size: 94px;
+}
+
+.logo img {
+    display: inline-block;
+    object-fit: contain;
+    height: 85%;
+}
+
+.img {
+    display: flex;
+    align-items: center;
+}
+
+.copy-r {
+    position: absolute;
+    text-align: center;
+    bottom: 15px;
+    color: rgb(230, 230, 230);
+    left: 155px;
+    font-size: 16px;
+}
+
+.image-container p>a {
+    color: rgb(230, 230, 230);
+    /* text-decoration: none; */
+    font-style: italic;
 }
