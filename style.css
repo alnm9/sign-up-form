@@ -139,7 +139,7 @@ footer {
 
 label {
     font-size: 13px;
-    letter-spacing: 0.15em;
+    letter-spacing: 0.15rem;
     color: rgb(41, 41, 41);
     font-weight: bold;
 }
@@ -163,4 +163,21 @@ p {
 .header-last {
     margin-top: 3rem;
     padding-bottom: 2rem;
+}
+
+button {
+    padding: 0.8em 3.5em;
+    border-radius: 20px;
+    border: none;
+    background-color: #596D48;
+    color: white;
+    font-family: "Unna";
+    font-weight: bold;
+    font-size: 18.5px;
+    margin: 15px 0 35px -5px;
+}
+
+button:hover {
+    background-color: #4b5c3d;
+    cursor: pointer;
 }
